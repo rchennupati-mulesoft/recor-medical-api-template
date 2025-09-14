@@ -1,0 +1,8 @@
+json:
+  logger:
+    disabled:
+      fields: "content"
+    application:
+      name: "${project.artifactId}"
+      version: "${project.version}"
+ 

@@ -1,0 +1,8 @@
+https:
+  port: "8081"
+api:
+  id: "333232"
+keystore:
+  type: "JKS"
+  path: "ssl/server-keystore.jks"
+  alias: "mule-server"
